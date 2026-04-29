@@ -3,8 +3,20 @@
 </p>
 <a name="top"></a>
 
-# yoRadio Fusion – ESP32 Web Radio
+# yoRadio Fusion - mod – ESP32 Web Radio
+This project has the folowing modifications added to the yoRadio-Fusion v.0.6.2:  
 
+Modified buttons size and form in web interface more suitable for phone screens.   
+Added options in the settings menu to:  
+ more startup options: autoplay, select startup preset or last station or SD
+ if it was last playing, startup volume last value or preset value  
+Added automatic daylight saving zones for European timezones.  
+Added support for LCD 1602 with modified display mode. In myoptions.h use as #define DSP_MODEL DSP_1602_MOD  
+Added push buttons for preset stations for quick jump, maximum 9 named BTN_1, BTN2_2, ... BTN_9. In myoptions.h you can define as example #define BTN_1  3 etc. In the seting menu in the web interface you can set the station number from the playlist to be linked to the buttons.  
+
+This project is a modified version of **yoRadio-Fusion**   
+https://github.com/SimZs/yoRadio-Fusion  
+Please visit the original git for documentation  
 This project is based on **ёRadio v0.9.720** by e2002:  
 https://github.com/e2002/yoradio  
 📌 *Reading the original documentation is strongly recommended.*
