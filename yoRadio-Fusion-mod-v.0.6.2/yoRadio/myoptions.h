@@ -17,21 +17,23 @@
 #define NAMEDAYS_FILE HU
 #define DIRECT_CHANNEL_CHANGE
 //#define LED_BUILTIN 255
-//Display
-//#define DSP_MODEL      DSP_ST7789_76
-//#define TFT_DC      9
-//#define TFT_CS      10
-//#define TFT_RST     -1
-//#define BRIGHTNESS_PIN      14
 
-//#define DSP_MODEL      DSP_1602
-#define DSP_MODEL DSP_1602_MOD
-#define LCD_RS      14
-#define LCD_E       13
-#define LCD_D4      12
-#define LCD_D5      11
-#define LCD_D6      10
-#define LCD_D7      9
+//Display
+//#define DSP_MODEL      DSP_ST7789_76  /* 2.25 inch ST7789 76x284 Display */
+#define DSP_MODEL      DSP_ILI9488  /* 3.5 inch 480x320 ILI9488 Display */
+#define TFT_DC      9
+#define TFT_CS      10
+#define TFT_RST     -1
+#define BRIGHTNESS_PIN      14
+
+
+//#define DSP_MODEL DSP_1602_MOD
+//#define LCD_RS      14
+//#define LCD_E       13
+//#define LCD_D4      12
+//#define LCD_D5      11
+//#define LCD_D6      10
+//#define LCD_D7      9
 
 #define I2S_DOUT      16
 #define I2S_BCLK      15
@@ -58,22 +60,8 @@
 //#define BTN_9         255
 
 #define USE_BUILTIN_LED false /* The RGB LED does not turn on.. */
-// --- VU-Meter Settings ---
-//#define DSP_VUMETER    true        // Enable the VU-meter
-//#define DSP_VUTYPE     1           // 0: Analog, 1: Studio (Bars), 2: Digital
-// --- Timezone (GMT+2) ---
-#define UTC_OFFSET     7200        // Simple +2 offset
-#define TZ_DEFAULT     "EET-2EEST,M3.5.0/3,M10.5.0/4" // Better for DST
-//#define DSP_NOSHADOW   true      // Turns off the clock text shadow
-//#define BRIGHT_DEFAULT 128         // 50% initial brightness
-//#define RGB_LED        -1          // Set to -1 to completely disable RGB hardware
-//#define RGB_LED_COUNT  0           // Turn off RGB LED
-//#define HOSTNAME       "yoradio"   // Access via http://yoradio.local
-//#define PLAYLIST_NUM   true       // Enables numbering for the playlist
-
-#define SD_SPIPINS  20, 19, 21      /* SCK, MISO, MOSI */
-#define SDC_CS      47
-//#define SDC_CS      18
-#define SDSPISPEED      4000000     /* 4MHz - Slower speed to prevent display flicker on shared SPI bus */
+//#define SD_SPIPINS  20, 19, 21      /* SCK, MISO, MOSI */
+//#define SDC_CS      47
+//#define SDSPISPEED      4000000     /* 4MHz - Slower speed to prevent display flicker on shared SPI bus */
 //#define RSSI_STEPS_MOD   -50,-60,-70,-80,-90 // For LCD1602_mod display
 #endif
